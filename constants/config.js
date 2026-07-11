@@ -17,9 +17,10 @@ import { Platform } from 'react-native';
 // =======================================================================
 // API CONFIGURATION
 // =======================================================================
-// Automatically detects your machine's local IP for Expo Go.
-// =======================================================================
+// Deployed backend server IP and Port
+export const API_URL = 'http://106.51.21.4:5000';
 
+/*
 const getApiUrl = () => {
     if (Platform.OS === 'web') {
         return 'http://localhost:5000';
@@ -46,6 +47,7 @@ const getApiUrl = () => {
 };
 
 export const API_URL = getApiUrl();
+*/
 
 console.log('Detected Backend API URL:', API_URL);
 
